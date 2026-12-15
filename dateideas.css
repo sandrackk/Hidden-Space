@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap');
+
+.page-header {
+    min-height: 0;
+}
+
+.date-ideas {
+    min-height: calc(100vh - 60px);
+    padding: 20px 24px 64px;
+    background: #f7f1e5;
+    color: #24211f;
+}
+
+.date-ideas > h1 {
+    margin: 12px 0 42px;
+    color: var(--red);
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(36px, 4.8vw, 60px);
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+}
+
+.filters {
+    width: min(100%, 1120px);
+    margin: 0 auto 40px;
+}
+
+.filter-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px 8px;
+}
+
+.filter-button {
+    min-height: 22px;
+    padding: 4px 8px;
+    border: 0;
+    border-radius: 999px;
+    background: #fff;
+    color: #77736f;
+    cursor: pointer;
+    font: inherit;
+    font-size: 9px;
+    line-height: 1;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.filter-button:hover,
+.filter-button:focus-visible {
+    background: #eadfcf;
+    color: var(--red);
+}
+
+.filter-button.is-selected {
+    background: var(--red);
+    color: #fff;
+}
+
+.filter-button:focus-visible,
+.card-link:focus-visible,
+.card-save:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+
+.filter-status {
+    margin: 0;
+    color: #6d6660;
+    font-size: 12px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 24px;
+    width: min(100%, 1180px);
+    margin: 0 auto;
+}
+
+.activity-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 100%;
+    padding: 10px 10px 38px;
+    flex-direction: column;
+    align-items: stretch;
+    align-self: stretch;
+    justify-self: stretch;
+    border-radius: 5px;
+    background: #fff;
+    box-shadow: 0 1px 5px rgba(48, 36, 27, 0.06);
+}
+
+.activity-card:hover {
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2%);
+}
+
+.activity-card[hidden] {
+    display: none;
+}
+
+.card-link {
+    display: flex;
+    min-width: 0;
+    height: 100%;
+    flex-direction: column;
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.3;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.card-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.card-heading h2 {
+    overflow: hidden;
+    margin: 0;
+    color: #171717;
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(10px, 0.78vw, 12px);
+    font-weight: 500;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.rating {
+    flex: 0 0 auto;
+    color: #171717;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.card-description {
+    min-height: 3.2em;
+    margin: 7px 0 8px;
+    color: #5d5853;
+    font-size: 9px;
+    font-style: italic;
+    line-height: 1.35;
+}
+
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: auto 0 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.card-tags li {
+    padding: 3px 5px;
+    border-radius: 2px;
+    background: #f1f0ed;
+    color: #77736f;
+    font-size: 8px;
+    line-height: 1;
+}
+
+.card-price {
+    margin: 0;
+    color: #171717;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.card-save {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: grid;
+    width: 18px;
+    height: 18px;
+    padding: 0;
+    place-items: center;
+    border: 0;
+    background: var(--red);
+    cursor: pointer;
+}
+
+.card-save svg {
+    width: 13px;
+    height: 13px;
+    fill: none;
+    stroke: #fff;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+.card-save[aria-pressed="true"] svg {
+    fill: #fff;
+}
+
+.no-results {
+    margin: 32px 0;
+    color: #6d6660;
+    text-align: center;
+}
+
+@media (max-width: 680px) {
+    .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px 18px;
+    }
+
+    .filters {
+            margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 640px) {
+    .date-ideas {
+        padding: 22px 18px 44px;
+    }
+
+    .date-ideas > h1 {
+        margin: 8px 0 28px;
+        font-size: clamp(44px, 12vw, 58px);
+    }
+
+    .filters {
+        margin-bottom: 32px;
+    }
+
+    .filter-options {
+        gap: 7px;
+    }
+
+    .filter-button {
+        min-height: 30px;
+        padding-inline: 10px;
+        font-size: 11px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 12px;
+    }
+
+    .activity-card {
+        padding: 7px 7px 34px;
+    }
+
+    .card-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+        margin-top: 8px;
+    }
+
+    .card-heading h2 {
+        max-width: 100%;
+        font-size: 12px;
+    }
+
+    .rating {
+        font-size: 10px;
+    }
+
+    .card-description {
+        min-height: 4.1em;
+        font-size: 11px;
+    }
+
+    .card-tags {
+        gap: 4px;
+    }
+
+    .card-tags li {
+        padding: 4px 5px;
+        font-size: 9px;
+    }
+
+    .card-price {
+        font-size: 11px;
+    }
+
+    .card-save {
+        right: 7px;
+        bottom: 7px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cards {
+        grid-template-columns: minmax(0, 1fr);
+        width: min(100%, 300px);
+    }
+
+    .card-heading {
+        align-items: baseline;
+        flex-direction: row;
+    }
+}

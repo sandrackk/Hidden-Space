@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.cooking-page {
+    background: #f7f1e5;
+    color: #24211f;
+    font-family: 'Inter', sans-serif;
+}
+
+.intro,
+.classes,
+.gallery-section,
+.review-section {
+    width: min(100%, 1280px);
+    margin-inline: auto;
+    padding-inline: clamp(24px, 3.6vw, 48px);
+}
+
+.intro {
+    padding-top: 20px;
+}
+
+.intro h1,
+.cooking-page h2 {
+    margin: 0;
+    color: var(--red);
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: 400;
+}
+
+.intro h1 {
+    font-size: clamp(28px, 3vw, 38px);
+    font-style: normal;
+    line-height: 1.05;
+}
+
+.address {
+    margin: 6px 0 18px;
+    color: #36312d;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(24px, 5vw, 52px);
+    align-items: start;
+}
+
+.intro-copy {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: clamp(14px, 1.45vw, 16px);
+    font-style: normal;
+    line-height: 1.28;
+}
+
+.pastry-image {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.kitchen-image {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.location-hours {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.intro-copy > p:not(.address) {
+    margin: 0 0 22px;
+}
+
+.website-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin: 4px 0 22px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--red);
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.website-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.kitchen-image,
+.pastry-image {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.kitchen-image {
+    aspect-ratio: 1.5;
+}
+
+.pastry-image {
+    aspect-ratio: 1.2;
+    object-position: center;
+}
+
+.location-hours {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: clamp(16px, 3vw, 24px);
+}
+
+.cooking-page h2 {
+    margin-bottom: 8px;
+    font-size: clamp(21px, 2.2vw, 26px);
+    line-height: 1.05;
+}
+
+.location-map {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.2;
+    border: 0;
+}
+
+.hours-list {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.24;
+}
+
+.hours-list > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+}
+
+.hours-list dt,
+.hours-list dd {
+    margin: 0;
+}
+
+.hours-list dd {
+    white-space: nowrap;
+}
+
+.classes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px clamp(28px, 8vw, 90px);
+    padding-top: clamp(30px, 4vw, 48px);
+}
+
+.class-category h2 {
+    margin-bottom: 5px;
+}
+
+.class-category ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.3;
+}
+
+.class-category li {
+    padding-left: 1px;
+}
+
+.class-category a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.class-category a:hover span:first-child,
+.class-category a:focus-visible span:first-child {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.class-category a span + span::before {
+    content: ' — ';
+}
+
+.gallery-section {
+    padding-top: clamp(38px, 5vw, 60px);
+}
+
+.gallery-section h2,
+.review-section h2 {
+    margin: 0 0 18px;
+    color: var(--red);
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: clamp(23px, 2.4vw, 28px);
+    font-weight: 400;
+    line-height: 1.05;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1.5fr 0.62fr 0.9fr;
+    grid-template-rows: clamp(150px, 21vw, 250px) clamp(120px, 16vw, 190px);
+    gap: 8px;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.gallery img:first-child {
+    grid-row: 1 / span 2;
+}
+
+.gallery img:nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.gallery img:nth-child(3) {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.gallery img:nth-child(4) {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.gallery img:nth-child(5) {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+.review-section {
+    padding-top: clamp(32px, 4.5vw, 54px);
+    padding-bottom: 44px;
+}
+
+.review-section h2 {
+    margin-bottom: 16px;
+}
+
+.review-section .commonninja_component {
+    min-height: 120px;
+}
+
+@media (max-width: 700px) {
+    .intro-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .intro-copy,
+    .pastry-image,
+    .kitchen-image,
+    .location-hours {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .intro-copy {
+        font-size: 15px;
+    }
+
+    .location-hours {
+        margin-top: 0;
+    }
+
+    .classes {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding-top: 32px;
+    }
+
+    .class-category ul {
+        font-size: 14px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(2, clamp(140px, 44vw, 220px));
+    }
+
+    .gallery img:first-child,
+    .gallery img:nth-child(2),
+    .gallery img:nth-child(3),
+    .gallery img:nth-child(4),
+    .gallery img:nth-child(5) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .location-hours {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .location-map {
+        aspect-ratio: 1.6;
+    }
+
+    .hours-list {
+        max-width: 280px;
+    }
+}

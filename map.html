@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffedc2">
+    <title>Map | Hidden Space</title>
+    <link rel="stylesheet" href="map.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="back-navigation.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <nav class="navbar navbar--inner" aria-label="Main navigation">
+            <a class="back-link" href="index.html">Back</a>
+
+            <div class="nav-links">
+                <a href="index.html#how-it-works">How it works</a>
+                <a href="dateideas.html">Date Ideas</a>
+                <a class="active" href="map.html" aria-current="page">Map</a>
+            </div>
+
+            <a class="saved-link" href="saved.html">
+                <span>Saved</span>
+                <span class="bookmark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path>
+                    </svg>
+                </span>
+            </a>
+        </nav>
+
+        <div class="map-heading">
+            <h1>Find a date <em>near you</em></h1>
+        </div>
+    </header>
+
+    <main class="map-body" aria-label="Map of date ideas">
+        <iframe
+            class="map-embed"
+            src="https://www.google.com/maps/d/embed?mid=1xwpC22ez32pQVyq8FUoENLKT6s3pvNg&amp;ehbc=2E312F"
+            title="Hidden Space date ideas map"
+            loading="lazy"
+            allowfullscreen
+        ></iframe>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">Hidden Space</a>
+
+        <nav class="footer-column" aria-label="Explore">
+            <h2>Explore</h2>
+            <a href="index.html">How it works</a>
+            <a href="dateideas.html">Date Ideas</a>
+            <a href="map.html" aria-current="page">Map</a>
+        </nav>
+
+        <div class="footer-column">
+            <h2>Get In Touch</h2>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </div>
+
+        <div class="footer-column">
+            <h2>Legal</h2>
+            <span>Privacy Policy</span>
+            <span>Terms</span>
+            <span>Cookies</span>
+        </div>
+    </footer>
+</body>
+</html>

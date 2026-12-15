@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffedc2">
+    <title>Date Ideas | Hidden Space</title>
+    <link rel="stylesheet" href="dateideas.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="dateideas.js" defer></script>
+    <script src="saved-activities.js" defer></script>
+    <script src="back-navigation.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <nav class="navbar navbar--inner" aria-label="Main navigation">
+            <a class="back-link" href="index.html">Back</a>
+
+            <div class="nav-links">
+                <a href="index.html#how-it-works">How it works</a>
+                <a class="active" href="dateideas.html" aria-current="page">Date Ideas</a>
+                <a href="map.html">Map</a>
+            </div>
+
+            <a class="saved-link" href="saved.html">
+                <span>Saved</span>
+                <span class="bookmark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path>
+                    </svg>
+                </span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="date-ideas">
+        <h1>What’s your vibe?</h1>
+
+        <section class="filters" aria-label="Filter date ideas">
+            <div class="filter-options" role="group" aria-label="Choose a category">
+                <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">All Category</button>
+                <button class="filter-button" type="button" data-filter="indoor" aria-pressed="false">Indoor</button>
+                <button class="filter-button" type="button" data-filter="outdoor" aria-pressed="false">Outdoor</button>
+                <button class="filter-button" type="button" data-filter="active" aria-pressed="false">Active</button>
+                <button class="filter-button" type="button" data-filter="passive" aria-pressed="false">Passive</button>
+                <button class="filter-button" type="button" data-filter="creative" aria-pressed="false">Creative</button>
+                <button class="filter-button" type="button" data-filter="food-drinks" aria-pressed="false">Food &amp; drinks</button>
+                <button class="filter-button" type="button" data-filter="easy-to-talk" aria-pressed="false">Easy to talk</button>
+                <button class="filter-button" type="button" data-filter="some-conversation" aria-pressed="false">Some conversation</button>
+            </div>
+            <p class="filter-status" aria-live="polite"></p>
+        </section>
+
+        <section class="cards" aria-label="Date ideas">
+            <article class="activity-card" data-tags="creative indoor easy-to-talk">
+                <a class="card-link" href="ceramic.html">
+                    <img class="card-image" src="images/ceramic-activitycard.png" alt="Hands holding a handmade pottery piece">
+                    <div class="card-heading">
+                        <h2>YŌNOBI Nybrogade</h2>
+                        <span class="rating">★ 4.2 (57)</span>
+                    </div>
+                    <p class="card-description">Coffee, clay, and classes in the heart of Copenhagen.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Creative</li><li>Indoor</li><li>Easy to talk</li>
+                    </ul>
+                    <p class="card-price">300 - 500 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save YŌNOBI Nybrogade" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="food-drinks indoor easy-to-talk">
+                <a class="card-link" href="catcafe.html">
+                    <img class="card-image" src="images/catcafe-activitycard.png" alt="A cat sitting in front of a ViKaLiKat poster">
+                    <div class="card-heading">
+                        <h2>ViKaLiKat</h2>
+                        <span class="rating">★ 5.0 (62)</span>
+                    </div>
+                    <p class="card-description">A cat café where you can relax and enjoy cute cats while chatting with your date, friends or even by yourself.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Food &amp; drinks</li><li>Indoor</li><li>Easy to talk</li>
+                    </ul>
+                    <p class="card-price">100 - 200 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save ViKaLiKat" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="passive some-conversation">
+                <a class="card-link" href="cookingclass.html">
+                    <img class="card-image" src="images/cookingclass-activitycard.png" alt="People preparing food together in a cooking class">
+                    <div class="card-heading">
+                        <h2>CPH Cooking Class</h2>
+                        <span class="rating">★ 4.7 (114)</span>
+                    </div>
+                    <p class="card-description">Cooking classes and dining events for everyone.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Passive</li><li>Some conversation</li>
+                    </ul>
+                    <p class="card-price">500 - 1,200 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save CPH Cooking Class" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="passive some-conversation">
+                <a class="card-link" href="map.html">
+                    <img class="card-image" src="images/resevoir-activitycard.png" alt="A couple talking at Reservoir">
+                    <div class="card-heading">
+                        <h2>Reservoir</h2>
+                        <span class="rating">★ 4.6 (173)</span>
+                    </div>
+                    <p class="card-description">A non-typical cinema date where you can still talk throughout and get food or cocktails served to your seat.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Passive</li><li>Some conversation</li>
+                    </ul>
+                    <p class="card-price">100 - 300 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save Reservoir" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="active outdoor easy-to-talk">
+                <a class="card-link" href="map.html">
+                    <img class="card-image" src="images/horse-activitycard.png" alt="Two people riding horses along a forest trail">
+                    <div class="card-heading">
+                        <h2>Amagervoksenridetur</h2>
+                        <span class="rating">★ 4.6 (111)</span>
+                    </div>
+                    <p class="card-description">Horse riding in Copenhagen’s beautiful nature.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Active</li><li>Outdoor</li><li>Easy to talk</li>
+                    </ul>
+                    <p class="card-price">500 - 2,000 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save Amagervoksenridetur" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="creative easy-to-talk indoor">
+                <a class="card-link" href="map.html">
+                    <img class="card-image" src="images/stemning-activitycard.png" alt="People making fragrance in a workshop">
+                    <div class="card-heading">
+                        <h2>Stemning</h2>
+                        <span class="rating">★ 4.7 (65)</span>
+                    </div>
+                    <p class="card-description">Mix, match, and discover your signature scent together and blend a scented candle to take home.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Creative</li><li>Easy to talk</li><li>Indoor</li>
+                    </ul>
+                    <p class="card-price">300 - 500 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save Stemning" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="passive creative easy-to-talk">
+                <a class="card-link" href="map.html">
+                    <img class="card-image" src="images/museum-activitycard.png" alt="Aerial view of Museum Ordrupgaard">
+                    <div class="card-heading">
+                        <h2>Museum Ordrupgaard</h2>
+                        <span class="rating">★ 5.0 (62)</span>
+                    </div>
+                    <p class="card-description">Exhibitions of iconic art, as well as Danish design and architecture.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Passive</li><li>Creative</li><li>Easy to talk</li>
+                    </ul>
+                    <p class="card-price">100 - 200 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save Museum Ordrupgaard" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+
+            <article class="activity-card" data-tags="active easy-to-talk indoor">
+                <a class="card-link" href="map.html">
+                    <img class="card-image" src="images/bowling-activitycard.png" alt="People bowling together at DGI City Bowling">
+                    <div class="card-heading">
+                        <h2>DGI City Bowling</h2>
+                        <span class="rating">★ 3.9 (559)</span>
+                    </div>
+                    <p class="card-description">A little friendly competition, plenty of laughs, and an easy way to break the ice.</p>
+                    <ul class="card-tags" aria-label="Categories">
+                        <li>Active</li><li>Easy to talk</li><li>Indoor</li>
+                    </ul>
+                    <p class="card-price">100 - 200 DKK</p>
+                </a>
+                <button class="card-save" type="button" aria-label="Save DGI City Bowling" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path></svg>
+                </button>
+            </article>
+        </section>
+
+        <p class="no-results" hidden>No date ideas match this category yet.</p>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">Hidden Space</a>
+        <nav class="footer-column" aria-label="Explore">
+            <h2>Explore</h2>
+            <a href="index.html">How it works</a>
+            <a href="dateideas.html" aria-current="page">Date Ideas</a>
+            <a href="map.html">Map</a>
+        </nav>
+        <div class="footer-column">
+            <h2>Get In Touch</h2>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </div>
+        <div class="footer-column">
+            <h2>Legal</h2>
+            <span>Privacy Policy</span>
+            <span>Terms</span>
+            <span>Cookies</span>
+        </div>
+    </footer>
+</body>
+</html>
