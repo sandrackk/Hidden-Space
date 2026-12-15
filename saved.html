@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffedc2">
+    <title>Saved | Hidden Space</title>
+    <link rel="stylesheet" href="saved.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="saved-activities.js" defer></script>
+    <script src="back-navigation.js" defer></script>
+</head>
+<body>
+    <header class="saved-page-header">
+        <nav class="navbar navbar--inner" aria-label="Main navigation">
+            <a class="back-link" href="index.html">Back</a>
+
+            <div class="nav-links">
+                <a href="index.html#how-it-works">How it works</a>
+                <a href="dateideas.html">Date Ideas</a>
+                <a href="map.html">Map</a>
+            </div>
+
+            <a class="saved-link" href="saved.html" aria-current="page">
+                <span>Saved</span>
+                <span class="bookmark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M7 4.5h10v15l-5-3.2-5 3.2z"></path>
+                    </svg>
+                </span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="saved-content">
+        <h1>Make a plan for two!</h1>
+        <section class="saved-favourites" aria-labelledby="favourites-title">
+            <header class="saved-favourites__header">
+                <div class="saved-favourites__title">
+                    <h2 id="favourites-title">Your favourites</h2>
+                    <button class="help-button" type="button" aria-label="Show date plan instructions" aria-haspopup="dialog">
+                        <img src="folder/help-circle.svg" alt="" aria-hidden="true">
+                    </button>
+                </div>
+                <p class="saved-count" aria-live="polite">0 saved ideas</p>
+            </header>
+            <div class="saved-cards" aria-live="polite"></div>
+            <p class="saved-empty">No saved ideas yet. Visit Date Ideas and tap a bookmark to save an activity.</p>
+        </section>
+        <section class="date-plan" aria-labelledby="date-plan-title">
+            <header class="date-plan__header">
+                <h2 id="date-plan-title">Your date plan</h2>
+                <p class="date-plan-count" aria-live="polite">0 stops</p>
+            </header>
+            <div class="plan-cards" aria-live="polite"></div>
+            <p class="plan-empty">Choose the activities you want to include by clicking their hearts.</p>
+            <button class="seal-plan-button" type="button" disabled>Seal the plan</button>
+        </section>
+    </main>
+
+    <dialog class="sealed-plan-dialog" aria-labelledby="sealed-plan-title">
+        <div class="sealed-plan-dialog__bar">
+            <button class="share-plan-button" type="button">
+                Share the plan
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"></path>
+                </svg>
+            </button>
+            <button class="sealed-plan-close" type="button" aria-label="Close sealed plan">&times;</button>
+        </div>
+        <p class="share-status" aria-live="polite"></p>
+        <textarea class="share-plan-text" aria-label="Date plan text" readonly hidden></textarea>
+        <a class="share-email-link" hidden>Share by email</a>
+        <div class="envelope-art">
+            <img class="envelope-art__image" src="folder/open-envelope.png" alt="">
+            <div class="envelope-letter">
+                <p>For you</p>
+                <h2 id="sealed-plan-title">A little date</h2>
+                <ul class="sealed-plan-activities"></ul>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="instructions-dialog" aria-labelledby="instructions-title">
+        <div class="instructions-panel">
+            <img src="folder/instruction-box.png" alt="" aria-hidden="true">
+            <button class="instructions-close" type="button" aria-label="Close instructions">&times;</button>
+            <div class="instructions-copy">
+                <h2 id="instructions-title">Instructions</h2>
+                <p>Your saved activities appear in Your favourites.</p>
+                <p>Choose the ones you’d like to include in your date plan by clicking on the heart.</p>
+                <p>When your plan is ready, select Seal the plan to create and share your date.</p>
+            </div>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">Hidden Space</a>
+        <nav class="footer-column" aria-label="Explore">
+            <h2>Explore</h2>
+            <a href="index.html">How it works</a>
+            <a href="dateideas.html">Date Ideas</a>
+            <a href="map.html">Map</a>
+        </nav>
+        <div class="footer-column">
+            <h2>Get In Touch</h2>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+        </div>
+        <div class="footer-column">
+            <h2>Legal</h2>
+            <span>Privacy Policy</span>
+            <span>Terms</span>
+            <span>Cookies</span>
+        </div>
+    </footer>
+</body>
+</html>
